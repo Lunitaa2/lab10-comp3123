@@ -1,0 +1,25 @@
+{
+  "name": "lab10",
+  "version": "1.0.0",
+  "description": "react using vite create class and fuctional component and change the state using lifecycle methods",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0",
+    "@types/react": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "globals": "17.13.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-redux": "^9.3.1",
+    "vite": "8.3.6"
+  }
+}
